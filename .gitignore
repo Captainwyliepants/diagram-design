@@ -1,4 +1,6 @@
-.claude/
+# Ignore local Claude state, but track the skill copy Claude Code auto-loads.
+.claude/*
+!.claude/skills/
 .mcp.json
 __pycache__/
 *.py[cod]
